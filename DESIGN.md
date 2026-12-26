@@ -36,13 +36,10 @@ Değerlerin tek kaynağı `assets/css/style.css` içindeki `:root` bloğudur. Ye
 
 - Dokunma alanı en az 44×44px.
 - Bir bölümde tek `.btn.primary`; diğer eylemler `.btn.ghost`.
-- Geçiş 0,15–0,3 sn. Süs hareketi yalnız modül girişinde.
+- Geçiş 0,15–0,3 sn. Süs hareketi yalnız modül girişinde; `prefers-reduced-motion` açıksa tüm hareket kapanır.
+- Klavye odağı altın renkli 3px halkayla gösterilir.
+- Kilitli veya tamamlanmış öğe `opacity` ile soluklaştırılmaz: saydam zemin, `--parchment-dim` metin, gerekirse kesikli kenarlık kullanılır.
 
 ## Bilinen eksikler
 
-26 Aralık 2026 denetiminde bulundu, henüz düzeltilmedi. İlgili dosyaya dokunulduğunda gider:
-
-- Kilitli bölüm kartları `opacity: 0.55` yüzünden 3,0–3,3:1 karşıtlıkta kalıyor (gereken 4,5:1).
-- Üst çubuktaki bağlantının tıklanan yüksekliği 26px.
-- `prefers-reduced-motion` ve özel `:focus-visible` stili yok.
-- Mevcut boşlukların bir kısmı (ör. 0,9, 1,1, 1,4rem) yukarıdaki basamakların dışında.
+- Senaryo ve quiz seçeneklerinin kenarlığı (`--line`) zemine göre yaklaşık 1,5:1 karşıtlıkta; becerideki denetim sınırı kuralı 3:1 ister.
