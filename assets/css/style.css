@@ -10,6 +10,7 @@
   --accent-soft: #e74c3c;
   --gold: #c9a84c;
   --line: #3a3226;
+  --line-strong: #7d6e54;
   --ok: #5a9e6f;
   --warn: #c98a3d;
   --radius: 10px;
@@ -263,7 +264,7 @@ section.lesson p.dim { color: var(--parchment-dim); }
 .scenario .choices { display: grid; gap: 0.5rem; }
 .scenario .choices button {
   background: var(--bg);
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   color: var(--parchment);
   font: inherit;
@@ -299,7 +300,7 @@ section.lesson p.dim { color: var(--parchment-dim); }
 .scenario .retry {
   margin-top: 0.75rem;
   background: none;
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
   color: var(--parchment-dim);
   border-radius: 999px;
   min-height: 44px;
@@ -322,7 +323,7 @@ section.lesson p.dim { color: var(--parchment-dim); }
 .quiz-box .choices { display: grid; gap: 0.5rem; }
 .quiz-box .choices button {
   background: var(--bg);
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   color: var(--parchment);
   font: inherit;

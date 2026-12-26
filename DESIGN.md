@@ -15,7 +15,8 @@ Değerlerin tek kaynağı `assets/css/style.css` içindeki `:root` bloğudur. Ye
 | `--gold` | `#c9a84c` | Başlık, etkin kart, ikincil düğme |
 | `--accent` | `#c0392b` | Birincil düğme, alıntı çizgisi. Koyu zeminde metin rengi olarak kullanılmaz (3,2:1) |
 | `--accent-soft` | `#e74c3c` | Küçük vurgu metni |
-| `--line` | `#3a3226` | Kenarlık ve ayırıcı |
+| `--line` | `#3a3226` | Kart kenarlığı ve ayırıcı |
+| `--line-strong` | `#7d6e54` | Tıklanan seçenek ve düğme kenarlığı (zeminde en az 3:1) |
 | `--ok`, `--warn` | `#5a9e6f`, `#c98a3d` | Cevap durumu. Yanında mutlaka metin bulunur |
 
 ## Yazı
@@ -39,7 +40,3 @@ Değerlerin tek kaynağı `assets/css/style.css` içindeki `:root` bloğudur. Ye
 - Geçiş 0,15–0,3 sn. Süs hareketi yalnız modül girişinde; `prefers-reduced-motion` açıksa tüm hareket kapanır.
 - Klavye odağı altın renkli 3px halkayla gösterilir.
 - Kilitli veya tamamlanmış öğe `opacity` ile soluklaştırılmaz: saydam zemin, `--parchment-dim` metin, gerekirse kesikli kenarlık kullanılır.
-
-## Bilinen eksikler
-
-- Senaryo ve quiz seçeneklerinin kenarlığı (`--line`) zemine göre yaklaşık 1,5:1 karşıtlıkta; becerideki denetim sınırı kuralı 3:1 ister.
